@@ -3,7 +3,7 @@
 沿着选择模板、提供内容、生成视频的流程讲解产品使用，适合工具教程和上手演示。
 
 模板与完整下载: https://motiongit.com/@motiongit/motiongit-promo-user
-版本: 2.6.7
+版本: 2.6.8
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料

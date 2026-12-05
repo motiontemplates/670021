@@ -5,7 +5,7 @@
   "owner": "motiongit",
   "slug": "motiongit-promo-user",
   "website": "https://motiongit.com/@motiongit/motiongit-promo-user",
-  "version": "2.6.7",
+  "version": "2.6.8",
   "technical": {
     "en": [
       "Declared runtime profile: html-canvas/1.",
@@ -16,7 +16,7 @@
       "通过模板参数和预设，将本期文字、数据或素材映射到已有动画工程。"
     ]
   },
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-05",
   "availability": "demo-only",
   "title": {
     "en": "Workflow Demo · Product Tutorial",
